@@ -36,7 +36,7 @@ export const projectsData = [
     description:
       "MedScribe 360 is a healthcare AI platform that helps doctors turn consultations into structured clinical notes and prescriptions while patients can log symptoms, book appointments, and view their medical history.",
     techStack: ["React", "Vite", "Node.js", "Express", "MongoDB", "Socket.IO", "Flask", "Groq API"],
-    liveLink: "",
+    liveLink: "https://medscribe-360.vercel.app",
     githubLink: "https://github.com/YashRaut24/VoiceScribe-360.git",
     image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/MedScribe360.webp",
   },
