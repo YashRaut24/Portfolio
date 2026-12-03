@@ -38,7 +38,7 @@ export const projectsData = [
     techStack: ["React", "Vite", "Node.js", "Express", "MongoDB", "Socket.IO", "Flask", "Groq API"],
     liveLink: "https://medscribe-360.vercel.app",
     githubLink: "https://github.com/YashRaut24/VoiceScribe-360.git",
-    image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/MedScribe360.webp",
+    image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/MedScribe360.webp?v=20261203",
   },
   {
     id: 5,
