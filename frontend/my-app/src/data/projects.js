@@ -46,7 +46,7 @@ export const projectsData = [
     description:
       "Findly is a smart search project focused on helping users quickly find what they need through a clean interface, faster lookup flow, and more efficient discovery experience.",
     techStack: ["React", "JavaScript", "CSS"],
-    liveLink: "",
+    liveLink: "https://findly-ruby-sigma.vercel.app",
     githubLink: "https://github.com/YashRaut24/Findly.git",
     image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/Findly.webp",
   },
