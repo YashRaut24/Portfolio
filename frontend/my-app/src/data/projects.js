@@ -65,7 +65,7 @@ export const projectsData = [
       "Sentence Transformers",
       "Groq API",
     ],
-    liveLink: "",
+    liveLink: "https://docwise-omega.vercel.app",
     githubLink: "https://github.com/YashRaut24/Docwise",
     image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/Docwise.webp",
   },
