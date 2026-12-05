@@ -71,6 +71,25 @@ export const projectsData = [
   },
   {
     id: 7,
+    title: "Scoutly",
+    description:
+      "Scoutly is an autonomous AI web research platform that searches live web data, streams cited Markdown research reports, offers a context-aware Q&A assistant and audio summaries, and supports saved history, public report sharing, and scheduled email digests.",
+    techStack: [
+      "React",
+      "Vite",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "FastAPI",
+      "Python",
+      "Groq API",
+    ],
+    liveLink: " https://scoutly-amber.vercel.app",
+    githubLink: "https://github.com/YashRaut24/Scoutly",
+    image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/Scoutly.webp",
+  },
+  {
+    id: 8,
     title: "VoxCode AI",
     description:
       "VoxCode AI is a voice-first coding assistant for Visual Studio Code that lets developers speak or type natural-language instructions, understand workspace context, and generate or explain code directly inside the editor.",
@@ -80,7 +99,7 @@ export const projectsData = [
     image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/VoxCodeAI.webp",
   },
   {
-    id: 8,
+    id: 9,
     title: "VaultEdge",
     description:
       "VaultEdge is a secure banking and financial management application that lets users manage accounts, transfers, deposits, withdrawals, bills, and virtual card activity through a Java-based interface.",
@@ -91,7 +110,7 @@ export const projectsData = [
   },
   
   {
-    id: 9,
+    id: 10,
     title: "JobVerse",
     description:
       "JobVerse is a full-stack Java Swing job portal with a MySQL backend that connects job seekers, employers, and admins through role-based dashboards, job applications, real-time chat, analytics, and interview or offer workflows.",
