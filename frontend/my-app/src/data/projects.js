@@ -100,6 +100,34 @@ export const projectsData = [
   },
   {
     id: 9,
+    title: "Compliq",
+    description:
+      "Compliq is an AI-powered complaint management platform for small businesses. It categorizes customer complaints, detects priority and sentiment, generates safe and empathetic reply drafts, manages complaint status, and provides analytics dashboards and CSV bulk processing.",
+    techStack: ["React", "Node.js", "Express", "MongoDB", "Recharts","Groq API", "JWT", "Zod", "CSV Processing"],
+    liveLink: "https://compliq-sigma.vercel.app",
+    githubLink: "https://github.com/YashRaut24/Compliq",
+    image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/Compliq.webp",
+  },
+  {
+    id: 10,
+    title: "Panelix",
+    description: "Panelix is a full-stack, AI-assisted interview practice platform that helps candidates prepare for technical roles through adaptive questions, role-specific rubrics, multi-agent evaluations, persistent session history, detailed reports, and personalized improvement plans.",
+    techStack: ["React", "TypeScript", "Python", "FastAPI", "Pydantic", "MongoDB", "OpenAI", "Recharts", "Docker"],
+    liveLink: "https://panelix-zeta.vercel.app",
+    githubLink: "https://github.com/YashRaut24/Panelix",
+    image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/Panelix.webp",
+  },
+  {
+    id: 11,
+    title: "Terravyn",
+    description: "Terravyn is a full-stack market-entry research platform that helps teams evaluate and compare regional opportunities using evidence-backed analysis, weighted scoring, live agent traces, source-grounded reports, human approval, and what-if pricing simulations.",
+    techStack: ["Python", "FastAPI", "Groq", "MongoDB", "Pydantic", "React", "Axios", "SSE", "Tavily", "Pytest", "Vitest", "Docker"],
+    liveLink: " https://terravyn-three.vercel.app",
+    githubLink: "https://github.com/YashRaut24/Terravyn",
+    image: "https://ik.imagekit.io/y4a2wkn9e/portfolio/Terravyn.webp",
+  },
+  {
+    id: 12,
     title: "VaultEdge",
     description:
       "VaultEdge is a secure banking and financial management application that lets users manage accounts, transfers, deposits, withdrawals, bills, and virtual card activity through a Java-based interface.",
@@ -110,7 +138,7 @@ export const projectsData = [
   },
   
   {
-    id: 10,
+    id: 13,
     title: "JobVerse",
     description:
       "JobVerse is a full-stack Java Swing job portal with a MySQL backend that connects job seekers, employers, and admins through role-based dashboards, job applications, real-time chat, analytics, and interview or offer workflows.",
